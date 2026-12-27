@@ -1,0 +1,15 @@
+"Sync paused" = "Sincronización en pausa";
+"Waiting for built-in display" = "Esperando la pantalla integrada";
+"Couldn’t restore keyboard brightness" = "No se pudo restaurar el brillo del teclado";
+"Couldn’t adjust keyboard brightness" = "No se pudo ajustar el brillo del teclado";
+"Keyboard backlight off" = "Teclado apagado";
+"Keyboard turns off at 0% screen brightness" = "El teclado se apaga con la pantalla al 0 %";
+"Approve in Login Items…" = "Autorizar en Ítems de inicio…";
+"Launch at Login" = "Abrir al iniciar sesión";
+"Brightness Sync is unavailable" = "Brightness Sync no está disponible";
+"Couldn’t access the built-in keyboard or display on this Mac." = "No se pudo acceder al teclado o a la pantalla de este Mac.";
+"Sync Keyboard Backlight" = "Sincronizar luz del teclado";
+"Quit Brightness Sync" = "Salir de Brightness Sync";
+"You can adjust it manually in System Settings → Keyboard." = "Puedes ajustarlo en Ajustes del Sistema → Teclado.";
+"Cancel" = "Cancelar";
+"Quit" = "Salir";
